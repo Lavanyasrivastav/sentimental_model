@@ -1,0 +1,31 @@
+git log --all --oneline -- .gitignore
+# Jupyter
+.ipynb_checkpoints/
+bert_sentiment_model.pth
+notebooks/bert_sentiment_model.pth
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.env/
+# Environment files
+.env
+.venv
+venv
+
+# Streamlit cache
+.streamlit/
+
+#Dataset
+Maindata.xlsx
+
+# Dataset backups
+*.csv
+*.xlsx~
+
+# Model files
+*.pth
+*.pt
+
+# IDE files
+.vscode/
+.idea/
